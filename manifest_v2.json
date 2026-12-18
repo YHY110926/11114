@@ -1,0 +1,45 @@
+{
+  "item": {
+    "id": "com.meihualu.xujing",
+    "restype": "quick_app",
+    "name": "墟境",
+    "description": "《墟境》· 手环里的文字修仙\n\n方寸屏幕，三百三十六乘四百八十。\n自炼气一层起笔，至飞升收卷。\n\n---\n\n一 · 修为\n\n修为自涨，离线亦涨。\n突破有率，败则跌两境。\n\n---\n\n二 · 地图\n\n十图铺陈，其二为 二十四乘二十 之巨幅，每图 二 Boss。\n\n　山青　·　水碧　·　妖紫　·　王棕\n\n---\n\n三 · 战斗\n\n回合相搏，主居左，敌居右。\n技能各具其效，暴击溅金字。\n\n---\n\n四 · 养成\n\n装备八位　·　套装十全\n灵宠廿五　·　伙伴六人\n\n每日 Boss，必落奇装。\n\n---\n\n五 · 道侣\n\n四女各怀心事，签到送礼以增情。\n三十 / 五十 / 九十 有赏，先至 一百 者，与君结为道侣。\n\n---\n\n六 · 界面\n\n底栏「修炼 / 历练 / 洞府 / 坊市」，左右轻滑；\n主线小说，上滑而读。\n\n\n\n---\n左滑底部，修炼历练洞府坊市，便可退出应用\n　著者：梅花鹭　　Q 群：1137605625",
+    "preview": [
+      "media/04ed09b5f918458d1e54834a6349fbc5.jpg",
+      "media/404cd527ac0306f49a841daf757e8ef2.jpg",
+      "media/cb5888e88e710288eddfe753e00694c9.jpg",
+      "media/d70f9fed9bb45cec72b2f1e98412e92f.jpg",
+      "media/8bb5a958ea1b449a2b4a4b397999f2b9.jpg"
+    ],
+    "icon": "media/8bb5a958ea1b449a2b4a4b397999f2b9.jpg",
+    "cover": "media/d70f9fed9bb45cec72b2f1e98412e92f.jpg",
+    "author": [
+      {
+        "name": "best",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [
+    {
+      "title": "爱发电",
+      "url": "https://afdian.com/item/e3407150f61c11f1b8d1525400c8052f",
+      "icon": "link"
+    }
+  ],
+  "downloads": {
+    "xmb10p": {
+      "version": "3.19.0",
+      "file_name": "downloads/墟境-3.19.0-手环10Pro.rpk",
+      "versionCode": 88
+    },
+    "xmb9p": {
+      "version": "3.19.0",
+      "file_name": "downloads/墟境-3.19.0-手环10Pro.rpk",
+      "versionCode": 88
+    }
+  },
+  "ext": {
+    "enableAstroBoxCreatorFeatures": true
+  }
+}
